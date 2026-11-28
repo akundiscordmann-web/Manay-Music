@@ -9,15 +9,15 @@ lavalink:
   server:
     password: "${LAVALINK_PASSWORD:youshallnotpass}"
     sources:
-      youtube: false
+      youtube: true
       bandcamp: true
       soundcloud: true
       http: true
-      local: false
+      local: true
     # Audio smoothness (only used when you self-host Lavalink with this file).
     # A bigger buffer rides out network jitter; lower Opus quality / resampling
     # costs less CPU, which is what usually causes stuttering on small servers.
-    bufferDurationMs: 800
+    bufferDurationMs: 0
     frameBufferDurationMs: 5000
     opusEncodingQuality: 6
     resamplingQuality: LOW
